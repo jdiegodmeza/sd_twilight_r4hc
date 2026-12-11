@@ -1,0 +1,16 @@
+# Never commit games, saves or personal files
+sd/roms/**/*.nds
+sd/roms/**/*.NDS
+sd/roms/**/*.gba
+sd/roms/**/*.zip
+sd/roms/**/*.7z
+*.sav
+*.SAV
+sd/roms/nds/saves/
+sd/_nds/TWiLightMenu/boxart/*.png
+sd/moonmemo/
+sd/GBA_Backup/
+
+# Tooling
+node_modules/
+theme-source/preview.png

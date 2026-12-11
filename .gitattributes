@@ -1,0 +1,2 @@
+# Store every file byte-for-byte (DS data files must not get line-ending conversion)
+* -text
